@@ -5,8 +5,6 @@
 
 **"Shall I commit?" Yes. "Shall I commit?" Yes. "Shall I commit?" ...**
 
-[Français](README.fr.md)
-
 An agent skill that reads your Claude Code history, counts the questions you keep answering the
 same way, and drafts the rules that answer them. You approve each one.
 
