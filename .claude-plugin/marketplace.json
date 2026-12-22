@@ -1,0 +1,6 @@
+{
+  "name": "stop-asking-me",
+  "description": "Find the questions your AI agent keeps asking.",
+  "owner": { "name": "stop-asking-me contributors" },
+  "plugins": [{ "name": "stop-asking-me", "source": "./", "description": "Find the questions your AI agent keeps asking." }]
+}

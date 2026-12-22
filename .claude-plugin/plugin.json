@@ -1,0 +1,7 @@
+{
+  "name": "stop-asking-me",
+  "version": "0.1.0",
+  "description": "Find the questions your AI agent keeps asking, and turn your usual answers into rules you approve.",
+  "license": "MIT",
+  "keywords": ["claude-code", "agent-skill", "claude-md", "productivity", "preferences"]
+}
