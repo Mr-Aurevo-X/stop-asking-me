@@ -1,5 +1,8 @@
 # stop-asking-me
 
+> **Fait maintenant partie d'[agent-aftercare](https://github.com/Mr-Aurevo-X/agent-aftercare)**, une seule installation avec cinq autres skills, sous le nom `/aftercare:rules`.
+> Les corrections et nouveautés vont là-bas : cette version n'est plus mise à jour.
+
 **« Je fais le commit ? » Oui. « Je fais le commit ? » Oui. « Je fais le commit ? »...**
 
 [English](README.md)
